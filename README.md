@@ -86,4 +86,4 @@ AEGIS operates on a two-phase model:
 
 MIT License. Free to use, adapt, and build upon.
 
-<!-- sync-activity: 2026-12-14T19:01:54Z (4a137b93) -->
+<!-- sync-activity: 2026-12-14T19:02:25Z (eb3fd3ad) -->
